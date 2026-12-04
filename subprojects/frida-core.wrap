@@ -1,6 +1,6 @@
 [wrap-git]
 url = https://github.com/frida/frida-core.git
-revision = 4a4fa1ce27c644392646ab12ac0f3e85a9cfa84d
+revision = 17.31.0
 depth = 1
 
 [provide]
